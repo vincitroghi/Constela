@@ -1,0 +1,10 @@
+CONSTELA 0.10 — INSTALAÇÃO VIA GITHUB PAGES
+
+1. Extraia o ZIP. Publique seus arquivos no mesmo repositório e na mesma pasta que serve o site atual (raiz ou docs, de acordo com Settings > Pages).
+2. Substitua index.html e mantenha a estrutura da pasta icons. Inclua manifest.webmanifest, sw.js e, se possível, .nojekyll (arquivo oculto). Não publique o ZIP nem seus backups JSON ou tokens.
+3. Aguarde a conclusão do GitHub Pages. Abra o endereço HTTPS do Constela no Chrome, não o HTML baixado. Recarregue e confira a marca v0.10.
+4. Use o botão Instalar aplicativo no Constela ou o menu do Chrome (Instalar aplicativo / Adicionar à tela inicial). Se já tiver um mero atalho antigo, remova o atalho da tela inicial — não limpe os dados do navegador — e instale de novo.
+5. As avaliações ficam no armazenamento local. Mantendo o mesmo domínio/protocolo e navegador/perfil, o armazenamento existente é reutilizado. Se necessário, restaure o backup JSON em Dados e método; a restauração substitui o estado local atual. Não publique esse backup.
+6. Depois da primeira visita online e da ativação do service worker, o catálogo local e o perfil funcionam offline. As consultas às bases online continuam exigindo internet. O Chrome controla a disponibilidade da instalação, que pode variar conforme a versão, contexto e dispositivo.
+
+NOVIDADE 0.10: as sugestões locais variam ao recarregar e pelo botão Novas sugestões. A rotação usa exposições das últimas cinco seleções de cada mídia, sem alterar notas ou afinidades. A busca por título mantém a ordenação estável. Se já tem a versão 0.9, basta atualizar index.html e sw.js; os ícones e o manifesto não mudaram.
