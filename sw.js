@@ -1,7 +1,7 @@
 'use strict';
 const scope = self.registration.scope;
 const prefix = 'constela-pwa-shell:' + scope + ':';
-const cacheName = prefix + '0.10.0';
+const cacheName = prefix + '0.11.0';
 const url = path => new URL(path, scope).href;
 const indexURL = url('./index.html');
 const rootURL = url('./');
